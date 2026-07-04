@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Harini Devi — The Atelier</title>
+<link rel="stylesheet" href="style.css" />
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div id="loading-screen">
+    <div class="loader-mark">HD</div>
+    <div class="loader-bar"><span></span></div>
+    <p class="loader-text">Opening the gallery…</p>
+  </div>
+
+  <!-- ============ 3D STAGE (fixed background) ============ -->
+  <canvas id="stage"></canvas>
+  <div id="vignette"></div>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="header">
+    <a href="#hall-0" class="logo">HD<span>.</span></a>
+    <nav class="navbar">
+      <a href="#hall-0" data-hall="0">Entrance</a>
+      <a href="#hall-1" data-hall="1">About</a>
+      <a href="#hall-2" data-hall="2">Experience</a>
+      <a href="#hall-3" data-hall="3">Skills</a>
+      <a href="#hall-4" data-hall="4">Projects</a>
+      <a href="#hall-5" data-hall="5">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu"><i class='bx bx-menu'></i></button>
+  </header>
+
+  <!-- ============ SIDE PROGRESS RAIL ============ -->
+  <div class="rail" id="rail">
+    <span data-hall="0" class="rail-dot active"><i>Entrance</i></span>
+    <span data-hall="1" class="rail-dot"><i>About</i></span>
+    <span data-hall="2" class="rail-dot"><i>Experience</i></span>
+    <span data-hall="3" class="rail-dot"><i>Skills</i></span>
+    <span data-hall="4" class="rail-dot"><i>Projects</i></span>
+    <span data-hall="5" class="rail-dot"><i>Contact</i></span>
+  </div>
+
+  <div class="scroll-cue" id="scroll-cue"><span></span> Scroll to walk through</div>
+
+  <!-- ============ SCROLL SPACER (drives the walk) ============ -->
+  <div id="scroll-track"></div>
+
+  <!-- ============ OVERLAY CONTENT HALLS ============ -->
+  <main class="halls">
+
+    <!-- HALL 0 — ENTRANCE / HERO -->
+    <section class="hall" id="hall-0" data-hall="0">
+      <div class="plaque plaque--hero">
+        <p class="eyebrow">The Atelier — Est. Chennai</p>
+        <h3 class="kicker">Hello, it's me</h3>
+        <h1 class="display-name">Harini Devi</h1>
+        <h3 class="role-line">And I'm a <span id="typed-role" class="typed"></span></h3>
+        <p class="lede">Versatile full-stack &amp; Oracle APEX developer who builds user-centric digital experiences — grounded in solid front-end craft and back-end engineering.</p>
+        <div class="hero-actions">
+          <a href="images/HARINI DEVI D.pdf" class="btn btn--brass">Check Résumé <i class='bx bx-down-arrow-alt'></i></a>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/harini-devi-d/" target="_blank" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://www.instagram.com/harini.1312" target="_blank" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+            <a href="mailto:hariniduraipandi003@gmail.com" aria-label="Email"><i class='bx bxl-gmail'></i></a>
+            <a href="https://github.com/HarinideviD" target="_blank" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALL 1 — ABOUT -->
+    <section class="hall" id="hall-1" data-hall="1">
+      <div class="plaque plaque--wide">
+        <p class="tag-label">Object No. 01 — Curator's Note</p>
+        <h2 class="display-h2">About <em>Me</em></h2>
+        <p class="body-copy">
+          I'm a passionate full-stack developer who enjoys creating dynamic, user-friendly websites and thrives on
+          bringing ideas to life through code and design. I'm constantly exploring new technologies to stay ahead
+          in an ever-evolving field.
+        </p>
+        <p class="body-copy">
+          When starting a new project, I study the requirements closely and choose technologies that fit — tailoring
+          each solution to the problem while leaning on the latest advancements available.
+        </p>
+
+        <div class="tabs">
+          <div class="tab-title">
+            <button class="tab-link active-link" data-tab="skills-tab">Skills</button>
+            <button class="tab-link" data-tab="education-tab">Education</button>
+          </div>
+          <div class="tab-contents active-tab" id="skills-tab">
+            <ul>
+              <li><span>Full Stack Developer</span>Expertise in building end-to-end web applications using modern technologies.</li>
+              <li><span>Web Development</span>Designing responsive web application interfaces.</li>
+              <li><span>Oracle APEX Development</span>Low-code application development on Oracle APEX &amp; EBS.</li>
+              <li><span>UI / UX</span>Designing thoughtful web &amp; app interfaces.</li>
+            </ul>
+          </div>
+          <div class="tab-contents" id="education-tab">
+            <ul>
+              <li><span>2025</span>B.Tech — Information Technology, Jeppiaar Engineering College, Chennai — 8.21 CGPA</li>
+              <li><span>2021</span>HSC — Nadar Saraswathi Girl's Hr. Sec. School, Theni — 91.6%</li>
+              <li><span>2019</span>SSLC — Nadar Saraswathi Girl's Hr. Sec. School, Theni — 87.8%</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALL 2 — EXPERIENCE -->
+    <section class="hall" id="hall-2" data-hall="2">
+      <div class="plaque plaque--wide">
+        <p class="tag-label">Object No. 02 — Exhibition History</p>
+        <h2 class="display-h2">Experience</h2>
+        <div class="exhibit-grid">
+          <article class="exhibit-card">
+            <p class="exhibit-year">Sep 2024 – Apr 2025</p>
+            <h3>Oracle APEX Developer Intern</h3>
+            <p class="exhibit-company">ProwessIQ Information Systems Private Limited</p>
+            <ul>
+              <li>Refactored the Endless Aisle application using custom CSS and reusable templates.</li>
+              <li>Built a real-time Gold Coin Stock Check interface with dynamic visualisations.</li>
+              <li>Delivered POS 24-25 enhancements: UI improvements, scanner features, performance boosts.</li>
+              <li>Built an Order Management System in Oracle APEX with responsive HTML/CSS/JS UI and tuned SQL/PL-SQL.</li>
+              <li>Automated invoice generation and order tracking to cut manual effort and errors.</li>
+              <li>Used Node.js to convert PDFs to images as part of invoice handling.</li>
+            </ul>
+            <a class="btn btn--ghost" href="https://drive.google.com/file/d/1Lv_4G_c3AVsJHQkULnfoeD_171pPN4RJ/view?usp=drive_link" target="_blank">View Certificate <i class='bx bx-link-external'></i></a>
+          </article>
+          <article class="exhibit-card">
+            <p class="exhibit-year">Aug 2025 – Present</p>
+            <h3>Senior Executive — COS</h3>
+            <p class="exhibit-company">SRF Limited</p>
+            <p class="exhibit-soon">New exhibit installing — details coming soon.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALL 3 — SKILLS -->
+    <section class="hall" id="hall-3" data-hall="3">
+      <div class="plaque plaque--wide">
+        <p class="tag-label">Object No. 03 — The Collection</p>
+        <h2 class="display-h2">What I Work With</h2>
+        <div class="skills-grid" id="skills-grid">
+          <!-- populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- HALL 4 — PROJECTS -->
+    <section class="hall hall--projects" id="hall-4" data-hall="4">
+      <div class="plaque plaque--wide plaque--projects">
+        <p class="tag-label">Object No. 04 — Latest Work</p>
+        <h2 class="display-h2">Selected Projects</h2>
+        <p class="body-copy">A short walk past the pieces I've enjoyed building most.</p>
+        <div class="projects-grid" id="projects-grid">
+          <!-- populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- HALL 5 — CONTACT -->
+    <section class="hall" id="hall-5" data-hall="5">
+      <div class="plaque plaque--wide">
+        <p class="tag-label">Object No. 05 — Guestbook</p>
+        <h2 class="display-h2">Let's Work Together</h2>
+        <p class="body-copy">Have a project, an idea, or just want to say hello? Sign the guestbook.</p>
+        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="51a1f86b-1d9f-4e95-82ff-130e794c2985">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Name" required />
+            <input type="email" name="email" placeholder="Email address" required />
+          </div>
+          <textarea name="message" placeholder="Your message" required></textarea>
+          <button type="submit" class="btn btn--brass">Send Message <i class='bx bx-send'></i></button>
+        </form>
+        <p id="form-status"></p>
+
+        <footer class="foot">
+          <div class="socials">
+            <a href="mailto:hariniduraipandi003@gmail.com" aria-label="Email"><i class='bx bxl-gmail'></i></a>
+            <a href="https://www.linkedin.com/in/harini-devi-d/" target="_blank" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://github.com/HarinideviD" target="_blank" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+          </div>
+          <p>© <span id="year"></span> Harini Devi. Built as a walk-through gallery.</p>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ CHATBOT ============ -->
+  <button id="chat-toggle" class="chat-toggle" aria-label="Open chat"><i class='bx bx-message-rounded-dots'></i></button>
+  <div id="chatbot" class="chatbot hidden">
+    <div class="chat-header">
+      <span><i class='bx bx-bot'></i> Ask Me Anything</span>
+      <button id="chat-close" class="chat-close" aria-label="Close chat">×</button>
+    </div>
+    <div class="chat-window" id="chat-window"></div>
+    <div class="suggested-questions" id="suggestions">
+      <button data-q="What are your skills?">Your skills?</button>
+      <button data-q="Tell me about your projects">Your projects?</button>
+      <button data-q="How can I contact you?">Contact you?</button>
+      <button data-q="Can I see your resume?">See résumé?</button>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="user-input" placeholder="Type your question…" />
+      <button id="chat-send" aria-label="Send"><i class='bx bx-send'></i></button>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
